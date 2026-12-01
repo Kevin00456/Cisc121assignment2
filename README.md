@@ -69,7 +69,3 @@ Each disc is centred at its index and has the radius stored at that index. Count
 **Approach:** Sort the discs’ start and end positions separately. At each start, count how many earlier discs are still open and add that many pairs. A disc whose end equals the current start is still open because the borders touch.
 
 **Complexity:** O(N log N) time and O(N) additional space.
-
-## AI Assistance
-
-ChatGPT helped write the pseudocode, Python solutions, example tests, and explanations for all five problems.
